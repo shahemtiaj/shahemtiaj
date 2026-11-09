@@ -28,7 +28,7 @@
 
 ### 📬 Reach Me
 
-📎 Website: [shahemtiaj.info](https://shahemtiaj.info)  
+📎 Website: [shahemtiaj.com](https://shahemtiaj.com)  
 📧 Email: shahemtiajahmed@gmail.com  
 
 ---
