@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 🧠 Typing Effect -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&width=520&lines=Shah+Emtiaj;Video+editor+%26+builder;Founder+of+PixiQor+%26+ShahiZone" alt="Shah Emtiaj — video editor and builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&width=520&lines=Shah+Emtiaj;Video+editor+%26+builder;COO+of+%26+ShahiZone" alt="Shah Emtiaj — video editor and builder" />
 
 I edit videos that build trust, help healthcare clinics grow, and build Chrome extensions people use every day.
 
@@ -27,15 +27,6 @@ I edit videos that build trust, help healthcare clinics grow, and build Chrome e
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🏥 <a href="https://pixiqor.com">PixiQor</a></h4>
-      Helps healthcare clinics get more patients every month.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎬 <a href="https://shahizone.com">ShahiZone</a></h4>
-      Video editing for doctors and clinics — <i>Content That Builds Trust.</i>
-    </td>
-  </tr>
 </table>
 
 ---
