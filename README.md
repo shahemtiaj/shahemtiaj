@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 🧠 Typing Effect -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&width=520&lines=Shah+Emtiaj;Video+editor+%26+builder;COO+of+%26+ShahiZone" alt="Shah Emtiaj — video editor and builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&width=520&lines=Shah+Emtiaj;Video+editor+%26+builder;COO+of+ShahiZone" alt="Shah Emtiaj — video editor and builder" />
 
 I edit videos that build trust, help healthcare clinics grow, and build Chrome extensions people use every day.
 
