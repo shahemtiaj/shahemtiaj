@@ -26,7 +26,6 @@ I edit videos that build trust, help healthcare clinics grow, and build Chrome e
       <a href="https://github.com/shahemtiaj/banglish-avro-for-chrome/releases/latest"><img src="https://img.shields.io/github/v/release/shahemtiaj/banglish-avro-for-chrome?label=release&color=FFC857" alt="SE Banglish Avro latest release"/></a>
     </td>
   </tr>
-  <tr>
 </table>
 
 ---
