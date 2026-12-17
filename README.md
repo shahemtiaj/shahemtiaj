@@ -6,14 +6,14 @@
 
 <br/>
 
-I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://shahizone.com)**. Most of what lives here started as a fix for something that slowed down my own edits: captions, rotoscoping, finding downloads, keeping notes. Then it grew into Android apps and Chrome extensions that other people use every day.
+I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://shahizone.com)**. Most of what lives here started as a fix for something that slowed down my own edits: captions, rotoscoping, finding downloads, keeping notes. Then it grew into Android apps on Google Play and five Chrome extensions that other people use every day.
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-dark.svg" width="100%" alt="5 tools for editors, 2 apps on Google Play, 2 Chrome extensions, 1 game in testing">
+  <img src="./assets/stats-dark.svg" width="100%" alt="5 tools for editors, 2 apps on Google Play, 5 Chrome extensions, 1 game in testing">
 </picture>
 
 <br/>
@@ -64,9 +64,9 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-apps-extensions-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-apps-extensions-light.svg">
-  <img src="./assets/section-apps-extensions-dark.svg" width="100%" alt="02 Apps and extensions">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-android-apps-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-android-apps-light.svg">
+  <img src="./assets/section-android-apps-dark.svg" width="100%" alt="02 Android apps">
 </picture>
 
 <table>
@@ -85,6 +85,24 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <sub><code>ANDROID GAME · IN TESTING</code></sub><br/>
+      <b><a href="https://github.com/shahemtiaj/zap-eels">Zap Eels: Snake Arena</a></b><br/><br/>
+      A snake arena game with a different map for every mode. <a href="https://shahemtiaj.github.io/zap-eels/">See the game page</a>.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-chrome-extensions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-chrome-extensions-light.svg">
+  <img src="./assets/section-chrome-extensions-dark.svg" width="100%" alt="03 Chrome extensions">
+</picture>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <sub><code>CHROME · REACT · TAILWIND</code></sub><br/>
       <b><a href="https://github.com/shahemtiaj/tabos-workspace">TabOS</a></b><br/><br/>
@@ -99,10 +117,25 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <sub><code>CHROME · RATED 5★</code></sub><br/>
+      <b><a href="https://chromewebstore.google.com/detail/se-color-picker/jlkfmjnggiakeoggdmchnpfkfebbacig">SE Color Picker</a></b><br/><br/>
+      An eyedropper for designers and developers, with auto-copy, palettes, gradients, favorites and pro export formats.<br/><br/>
+      <a href="https://chromewebstore.google.com/detail/se-color-picker/jlkfmjnggiakeoggdmchnpfkfebbacig"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="SE Color Picker on the Chrome Web Store"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>CHROME · RATED 5★</code></sub><br/>
+      <b><a href="https://chromewebstore.google.com/detail/se-save-image-as-type/lcdhcfpnpejkiilidhgjbdkcdojdpegd">SE Save Image As Type</a></b><br/><br/>
+      Right-click any image on the web and save it in the format you actually need.<br/><br/>
+      <a href="https://chromewebstore.google.com/detail/se-save-image-as-type/lcdhcfpnpejkiilidhgjbdkcdojdpegd"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="SE Save Image As Type on the Chrome Web Store"/></a>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
-      <sub><code>ANDROID GAME · IN TESTING</code></sub><br/>
-      <b><a href="https://github.com/shahemtiaj/zap-eels">Zap Eels: Snake Arena</a></b><br/><br/>
-      A snake arena game with a different map for every mode. <a href="https://shahemtiaj.github.io/zap-eels/">See the game page</a>.
+      <sub><code>CHROME · LOCAL, NO TRACKING</code></sub><br/>
+      <b><a href="https://chromewebstore.google.com/detail/se-video-downloader/ipoeflcacdpncehmlkghdgieajpmomkk">SE Video Downloader</a></b><br/><br/>
+      Finds publicly accessible HTML5 videos on a page and saves them with Chrome's own download manager. Search, sort, history and light/dark themes.<br/><br/>
+      <a href="https://chromewebstore.google.com/detail/se-video-downloader/ipoeflcacdpncehmlkghdgieajpmomkk"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="SE Video Downloader on the Chrome Web Store"/></a>
     </td>
   </tr>
 </table>
@@ -112,7 +145,7 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-toolkit-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/section-toolkit-light.svg">
-  <img src="./assets/section-toolkit-dark.svg" width="100%" alt="03 Toolkit">
+  <img src="./assets/section-toolkit-dark.svg" width="100%" alt="04 Toolkit">
 </picture>
 
 <sub><code>EDITING</code></sub><br/>
@@ -126,7 +159,7 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-say-hello-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/section-say-hello-light.svg">
-  <img src="./assets/section-say-hello-dark.svg" width="100%" alt="04 Say hello">
+  <img src="./assets/section-say-hello-dark.svg" width="100%" alt="05 Say hello">
 </picture>
 
 <a href="https://shahemtiaj.com"><img src="https://img.shields.io/badge/shahemtiaj.com-1F150C?style=for-the-badge&logo=googlechrome&logoColor=E1DCC9" alt="shahemtiaj.com" height="28"/></a> <a href="mailto:shahemtiajahmed@gmail.com"><img src="https://img.shields.io/badge/Email-1F150C?style=for-the-badge&logo=gmail&logoColor=E1DCC9" alt="Email" height="28"/></a> <a href="https://x.com/shahemtiaj"><img src="https://img.shields.io/badge/%40shahemtiaj-1F150C?style=for-the-badge&logo=x&logoColor=E1DCC9" alt="@shahemtiaj" height="28"/></a> <a href="https://facebook.com/shahemtiaj"><img src="https://img.shields.io/badge/Facebook-1F150C?style=for-the-badge&logo=facebook&logoColor=E1DCC9" alt="Facebook" height="28"/></a> <a href="https://shahizone.com"><img src="https://img.shields.io/badge/ShahiZone-1F150C?style=for-the-badge" alt="ShahiZone" height="28"/></a> <a href="https://shahemtiaj.gumroad.com"><img src="https://img.shields.io/badge/Gumroad-1F150C?style=for-the-badge&logo=gumroad&logoColor=E1DCC9" alt="Gumroad" height="28"/></a>
