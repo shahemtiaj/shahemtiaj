@@ -89,13 +89,13 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
       <sub><code>CHROME · REACT · TAILWIND</code></sub><br/>
       <b><a href="https://github.com/shahemtiaj/tabos-workspace">TabOS</a></b><br/><br/>
       A private, offline-first new tab: workspaces, bookmarks, tasks, habits, a focus timer and weather on one glass dashboard.<br/><br/>
-      <a href="https://chromewebstore.google.com/detail/tabos-%E2%80%94-new-tab-reimagine/ifeekdlkelpelicbchjkafjmknooplgo"><img src="https://img.shields.io/chrome-web-store/users/ifeekdlkelpelicbchjkafjmknooplgo?style=flat-square&label=users&logo=googlechrome&logoColor=E1DCC9&labelColor=1F150C&color=412D15" alt="TabOS users"/></a>
+      <a href="https://chromewebstore.google.com/detail/tabos-%E2%80%94-new-tab-reimagine/ifeekdlkelpelicbchjkafjmknooplgo"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="TabOS on the Chrome Web Store"/></a>
     </td>
     <td width="50%" valign="top">
       <sub><code>CHROME · TYPESCRIPT</code></sub><br/>
       <b><a href="https://github.com/shahemtiaj/banglish-avro-for-chrome">SE Banglish Avro</a></b><br/><br/>
       Avro-style phonetic Bangla typing on every website. Type English letters, get Bangla, with smart suggestions.<br/><br/>
-      <a href="https://chromewebstore.google.com/detail/se-banglish-avro-for-chro/negapmfaeibbdafolmhidaoiddcigdbh"><img src="https://img.shields.io/chrome-web-store/users/negapmfaeibbdafolmhidaoiddcigdbh?style=flat-square&label=users&logo=googlechrome&logoColor=E1DCC9&labelColor=1F150C&color=412D15" alt="SE Banglish Avro users"/></a>
+      <a href="https://chromewebstore.google.com/detail/se-banglish-avro-for-chro/negapmfaeibbdafolmhidaoiddcigdbh"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="SE Banglish Avro on the Chrome Web Store"/></a>
     </td>
   </tr>
   <tr>
