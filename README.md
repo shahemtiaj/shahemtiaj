@@ -6,14 +6,14 @@
 
 <br/>
 
-I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://shahizone.com)**. Most of what lives here started as a fix for something that slowed down my own edits: captions, rotoscoping, finding downloads, keeping notes. Then it grew into Android apps on Google Play and five Chrome extensions that other people use every day.
+I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://shahizone.com)**. Most of what lives here started as a fix for something that slowed down my own edits: captions, rotoscoping, finding downloads, keeping notes. Then it grew into three Android apps on Google Play, five Chrome extensions and a web app that other people use every day, plus Bangla translations and fixes for open source projects.
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-dark.svg" width="100%" alt="5 tools for editors, 2 apps on Google Play, 5 Chrome extensions, 1 game in testing">
+  <img src="./assets/stats-dark.svg" width="100%" alt="6 tools for editors, 3 apps on Google Play, 5 Chrome extensions, 20+ pull requests merged in open source">
 </picture>
 
 <br/>
@@ -53,10 +53,15 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <sub><code>AFTER EFFECTS + PREMIERE PRO · FREE</code></sub><br/>
       <b><a href="https://github.com/shahemtiaj/ae-note-keeper">AE Note Keeper</a></b><br/><br/>
       A notes panel that follows you across every project. Paste scripts, code or briefs of any length and find them again later.
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>CLAUDE SKILL · VIDEO</code></sub><br/>
+      <b><a href="https://github.com/shahemtiaj/cinematic-ad-reel">Cinematic Ad Reel</a></b><br/><br/>
+      A Claude skill that turns raw talking-head clips into cinematic vertical ad reels: word-timed Bangla and English captions, presenter cut-out, B-roll, transitions and sound design.
     </td>
   </tr>
 </table>
@@ -86,9 +91,10 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub><code>ANDROID GAME · IN TESTING</code></sub><br/>
-      <b><a href="https://github.com/shahemtiaj/zap-eels">Zap Eels: Snake Arena</a></b><br/><br/>
-      A snake arena game with a different map for every mode. <a href="https://shahemtiaj.github.io/zap-eels/">See the game page</a>.
+      <sub><code>ANDROID GAME · PLAY GAMES</code></sub><br/>
+      <b><a href="https://shahemtiaj.github.io/zap-eels/">Zap Eels: Snake Arena</a></b><br/><br/>
+      A snake arena game with a different map for every mode, character upgrades and Google Play Games achievements.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.emtiaj.zapeels"><img src="https://img.shields.io/badge/Google%20Play-Get%20it-412D15?style=flat-square&labelColor=1F150C&logo=googleplay&logoColor=E1DCC9" alt="Google Play Get it"/></a>
     </td>
   </tr>
 </table>
@@ -143,9 +149,34 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
 <br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-web-open-source-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-web-open-source-light.svg">
+  <img src="./assets/section-web-open-source-dark.svg" width="100%" alt="04 Web and open source">
+</picture>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>WEB APP · PRIVATE BY DESIGN</code></sub><br/>
+      <b><a href="https://shahemtiaj.github.io/mailpeek/">MailPeek</a></b><br/><br/>
+      Open any email file (.eml, .msg, .pst, .mbox and 30 more formats) as a clean, searchable mailbox right in your browser. Nothing is uploaded.<br/><br/>
+      <a href="https://shahemtiaj.github.io/mailpeek/"><img src="https://img.shields.io/badge/Open-MailPeek-412D15?style=flat-square&labelColor=1F150C&logo=googlechrome&logoColor=E1DCC9" alt="Open MailPeek"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>20+ MERGED PULL REQUESTS</code></sub><br/>
+      <b><a href="https://github.com/search?q=author%3Ashahemtiaj+is%3Apr+is%3Amerged+-user%3Ashahemtiaj&type=pullrequests">Open source contributions</a></b><br/><br/>
+      Bangla translations and fixes merged into other people's projects, including <a href="https://github.com/jason5ng32/MyIP">MyIP</a> · <a href="https://github.com/Dpro-at/Tel-Agent">Tel-Agent</a> · <a href="https://github.com/Dpro-at/Girru">Girru</a> · <a href="https://github.com/Chnapy/PKVault">PKVault</a> · <a href="https://github.com/Luzifer/ots">ots</a> · <a href="https://github.com/jssrom/kashif">kashif</a> · <a href="https://github.com/TricklePay/tricklepay-frontend">TricklePay</a> · <a href="https://github.com/kerfworks/wallpaper-align">wallpaper-align</a> · <a href="https://github.com/AndriiShramko/shramko-goggles-link">shramko-goggles-link</a>.<br/><br/>
+      <a href="https://github.com/search?q=author%3Ashahemtiaj+is%3Apr+is%3Amerged+-user%3Ashahemtiaj&type=pullrequests"><img src="https://img.shields.io/badge/See-merged%20PRs-412D15?style=flat-square&labelColor=1F150C&logo=github&logoColor=E1DCC9" alt="See merged PRs"/></a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-toolkit-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/section-toolkit-light.svg">
-  <img src="./assets/section-toolkit-dark.svg" width="100%" alt="04 Toolkit">
+  <img src="./assets/section-toolkit-dark.svg" width="100%" alt="05 Toolkit">
 </picture>
 
 <sub><code>EDITING</code></sub><br/>
@@ -159,7 +190,7 @@ I'm a video editor from Habiganj, Bangladesh, and COO of **[ShahiZone](https://s
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-say-hello-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/section-say-hello-light.svg">
-  <img src="./assets/section-say-hello-dark.svg" width="100%" alt="05 Say hello">
+  <img src="./assets/section-say-hello-dark.svg" width="100%" alt="06 Say hello">
 </picture>
 
 <a href="https://shahemtiaj.com"><img src="https://img.shields.io/badge/shahemtiaj.com-1F150C?style=for-the-badge&logo=googlechrome&logoColor=E1DCC9" alt="shahemtiaj.com" height="28"/></a> <a href="mailto:shahemtiajahmed@gmail.com"><img src="https://img.shields.io/badge/Email-1F150C?style=for-the-badge&logo=gmail&logoColor=E1DCC9" alt="Email" height="28"/></a> <a href="https://x.com/shahemtiaj"><img src="https://img.shields.io/badge/%40shahemtiaj-1F150C?style=for-the-badge&logo=x&logoColor=E1DCC9" alt="@shahemtiaj" height="28"/></a> <a href="https://facebook.com/shahemtiaj"><img src="https://img.shields.io/badge/Facebook-1F150C?style=for-the-badge&logo=facebook&logoColor=E1DCC9" alt="Facebook" height="28"/></a> <a href="https://shahizone.com"><img src="https://img.shields.io/badge/ShahiZone-1F150C?style=for-the-badge" alt="ShahiZone" height="28"/></a> <a href="https://shahemtiaj.gumroad.com"><img src="https://img.shields.io/badge/Gumroad-1F150C?style=for-the-badge&logo=gumroad&logoColor=E1DCC9" alt="Gumroad" height="28"/></a>
